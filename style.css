@@ -89,3 +89,9 @@ footer a { color: #fff; }
   .svc { gap: 32px; }
   .facts td:first-child, table.plain td:first-child { width: 120px; }
 }
+
+/* published before the shop photos (Pavel 2026-12-05: "publish the new website.. without the photos for now"): the
+   photo places hidden and the rows one column; delete this block when the photos are in */
+.photo { display: none; }
+.row { grid-template-columns: 1fr; }
+.page > .row:first-child { border-top: 0; padding-top: 0; }

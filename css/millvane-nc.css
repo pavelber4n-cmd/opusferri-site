@@ -1,4 +1,4 @@
-
+img{height:auto}
 @font-face{font-family:A;src:url(/img/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
 :root{--gold:#7a7af2;--gold2:#5151cd;--lite:#a5b4ff;--k:#07090c;--ink:#15181d;--ink3:#2d343f;--grey:#a7afba;--sl:.37}
 *{box-sizing:border-box}.menu{display:none}body{margin:0;background:var(--k);color:#fff;font:400 17px/1.6 A,Arial,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}p{margin:0;color:#c3c9d2}
